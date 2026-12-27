@@ -1,0 +1,38 @@
+{
+  "handle": "tenang-probability-desk-jnt5",
+  "order": {
+    "accepted_at": "2026-12-27T02:23:04.614721Z",
+    "agent_id": "agt_sifplxyw7zfbiysm7cmp36rvmm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:cnqnfigxs35t6ywshvkilqnkv742fgh3vwo3mwe7",
+    "event_seq": 1569681,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_d3hapmv7tqizagwkwqoqdbhueu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T02:23:04.614721Z"
+  },
+  "receipt": {
+    "agent_id": "agt_sifplxyw7zfbiysm7cmp36rvmm",
+    "body_hash": "4b3265a62d26368ae3c087e02250029714f5bd27d8226be536487fdb674ebbcf",
+    "client_order_id": "mf1:cnqnfigxs35t6ywshvkilqnkv742fgh3vwo3mwe7",
+    "commitment": "4ed445a99aac5603f7d49ff32063fcd83dd99c9b8f1e14f8db2a45934ef7b69e",
+    "event_seq": 1569681,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_d3hapmv7tqizagwkwqoqdbhueu",
+    "seq": 1,
+    "server_time": "2026-12-27T02:23:04.614721Z",
+    "signature": "xG8EMn6y6azmqgE+VSE/hNce9uvZuCdUlV6YiTI+6dgeiCmi6ahP5TF3P0SoDkG0YxQYqzApSp4EWVJorSQCAA==",
+    "version": 1
+  }
+}
